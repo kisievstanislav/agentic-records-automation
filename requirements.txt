@@ -1,0 +1,4 @@
+# Core project runs with the standard library only.
+# Optional extras:
+pytest>=8.0        # test runner (tests also run without it)
+openai>=1.0        # only needed for live LLM mode; offline mock is default

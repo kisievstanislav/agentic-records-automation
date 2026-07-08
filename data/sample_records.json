@@ -1,0 +1,17 @@
+[
+  {"record_id": "R-1001", "raw_text": "Letter from the Office of the Clerk regarding 2024 acquisitions.",
+   "title": "Clerk correspondence re: acquisitions", "record_type": null,
+   "received_date": "03/14/2024", "creator": "Office of the Clerk", "classification": "PUBLIC"},
+  {"record_id": "R-1002", "raw_text": "Vendor invoice for manuscript conservation supplies.",
+   "title": "Acquisition invoice #4471", "received_date": "2024-04-02",
+   "creator": "Acquisitions Div", "classification": "PUBLIC"},
+  {"record_id": "R-1003", "raw_text": "Sealed personnel file - restricted handling required.",
+   "title": "Personnel record", "received_date": "2024-05-10",
+   "creator": "Office of the Clerk", "classification": "RESTRICTED"},
+  {"record_id": "R-1004", "raw_text": "Miscellaneous unlabeled scan with no clear subject.",
+   "title": null, "received_date": "May 9, 2024", "creator": "Unknown Office",
+   "classification": null},
+  {"record_id": "R-1005", "raw_text": "Congressional hearing transcript excerpt on copyright reform.",
+   "title": "Hearing transcript excerpt", "received_date": "2024-06-01",
+   "creator": "Congressional Research Service", "classification": "PUBLIC"}
+]
